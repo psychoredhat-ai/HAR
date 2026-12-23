@@ -1,0 +1,28 @@
+USB STORGE:
+------------
+
+> A USB pen drive, also called a USB flash drive or USB memory stick, is a small portable device used to store, transfer, and carry digital data.
+
+> Common storage sizes are 16 GB, 32 GB, 64 GB, 128 GB, 256 GB, and 512 GB.
+
+> Computer → USB connector → Controller → Flash memory → Your files
+
+| Type                      | Main feature                                                  |
+| ------------------------- | ------------------------------------------------------------- |
+| USB-A pen drive           | Traditional rectangular USB connector                         |
+| USB-C pen drive           | Newer, reversible connector; useful for modern phones/laptops |
+| Dual USB drive            | Has USB-A + USB-C connectors                                  |
+| USB 2.0                   | Older, slower, inexpensive, BLACK                             |
+| USB 3.0 / 3.1 / 3.2       | Much faster data transfer, BLUE                               |
+| High-capacity flash drive | 128 GB, 256 GB, 512 GB, 1 TB, etc.                            |
+| Encrypted/Secure drive    | Provides additional protection for sensitive data             |
+
+
+| Feature          | Pen Drive     | HDD           | SSD                   |
+| ---------------- | ------------- | ------------- | --------------------- |
+| Size             | Very small    | Larger        | Medium/small          |
+| Portability      | Excellent     | Moderate      | Good                  |
+| Moving parts     | No            | Yes           | No                    |
+| Speed            | Moderate–high | Usually lower | High                  |
+| Storage capacity | Usually lower | Very high     | High                  |
+| Main use         | File transfer | Large storage | Fast computer storage |
